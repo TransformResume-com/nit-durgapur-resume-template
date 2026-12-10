@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-durgapur-resume-template?ref=github)
 
-![NIT Durgapur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595f-c493-70f8-96df-7fc7f43ab811/1796801337609.webp)
+![NIT Durgapur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595f-c493-70f8-96df-7fc7f43ab811/1796801337609.webp)
 
 [Download the sample PDF](nit-durgapur-resume-template.pdf)
 
